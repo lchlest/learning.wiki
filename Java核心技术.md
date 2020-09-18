@@ -1,1 +1,5 @@
 Java锁底层原理：https://juejin.im/post/6872989550868856840?utm_source=gold_browser_extension
+
+**Java GC详解**
+
+https://juejin.im/post/6873020531591872525?utm_source=gold_browser_extension
